@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -8,22 +8,26 @@
 }
 
 a {
-  text-decoration: none;  
+    text-decoration: none;
 }
+
 body {
-   
-    background-color:hsl(0, 0%, 8%);    
+
+    background-color: hsl(0, 0%, 8%);
     font-size: 0.6875rem;
 }
-h1{
+
+h1 {
     font-weight: 700;
 }
-main{
+
+main {
     display: flex;
     height: 100vh;
     justify-content: center;
     align-items: center;
 }
+
 #user-img img {
     display: block;
     height: auto;
@@ -32,21 +36,25 @@ main{
     margin: 0px auto;
     object-fit: cover;
 }
-P{
+
+P {
     margin: 10px;
     font-weight: 400;
 }
+
 article {
-    color:hsl(0, 0%, 100%); 
-    width: min(100% , 320PX);
+    color: hsl(0, 0%, 100%);
+    width: min(100%, 320PX);
     background-color: hsl(0, 0%, 12%);
     border-radius: 12px;
     text-align: center;
     padding: 20px;
 }
+
 #user-address {
     color: hsl(75, 94%, 57%);
 }
+
 .social-media a {
     display: block;
     background-color: hsl(0, 0%, 20%);
@@ -58,12 +66,12 @@ article {
     text-align: center;
     border-radius: 10px;
 }
+
 .social-media a:hover {
-     color: hsl(75, 94%, 57%);
+    color: hsl(75, 94%, 57%);
 }
+
 .social-media a:focus-visible {
-
-
     outline: 2px solid hsl(75, 94%, 57%);
     outline-offset: 2px;
 }
