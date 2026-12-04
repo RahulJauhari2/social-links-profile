@@ -25,4 +25,4 @@ A responsive social links profile card built as a Frontend Mentor challenge.
 
 ## Author
 
-- Rahul Jauhari — [GitHub](https://github.com/your-username)
+- Rahul Jauhari — [GitHub](https://github.com/RahulJauhari2)
