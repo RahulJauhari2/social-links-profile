@@ -61,7 +61,7 @@ article {
 .social-media a:hover {
      color: hsl(75, 94%, 57%);
 }
-.social-media a:focus {
+.social-media a:focus-visible {
 
 
     outline: 2px solid hsl(75, 94%, 57%);
